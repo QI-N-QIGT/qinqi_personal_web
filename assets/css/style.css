@@ -187,12 +187,9 @@ a:hover { text-decoration: underline; }
 }
 /* Academic updates keep the original typography and accent color. */
 .profile-info { max-width: calc(100% - 320px); }
-.profile-metrics { margin: 10px 0 0; font-size: 14px; }
-.profile-metrics small { display: block; color: var(--muted); font-size: 12px; }
 .pub-doi { font-size: 14px; overflow-wrap: anywhere; }
 .academic-note { color: var(--muted); font-size: 14px; }
-.experience ul, .patents ol { padding-left: 20px; }
-.patents li { margin-bottom: 10px; }
+.experience ul { padding-left: 20px; }
 @media (max-width: 640px) {
   header.profile-header { min-height: 0; }
   .main-nav ul { flex-wrap: wrap; gap: 4px; padding-right: 65px; }

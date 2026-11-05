@@ -57,7 +57,7 @@
   "2020–2025 Ph.D. in Integrated Circuits Science and Engineering, Tsinghua University",
   "2016–2020 B.Eng. in Communication Engineering, Shandong University"
 ],
-      pubsTitle: "Publications and Patents",
+      pubsTitle: "Publications",
       journalsTitle: 'Journal Papers',
       conferencesTitle: 'Conference Papers',
       journals: [
@@ -243,11 +243,7 @@
 ],
       experienceTitle: "Research Experience",
       experience: ["2025–Present · Postdoctoral Researcher, School of Integrated Circuits, Tsinghua University"],
-      metrics: "1,101 citations · h-index: 12 · i10-index: 14",
-      metricsDate: "Google Scholar · 4 November 2026",
-      patentsTitle: "Selected Patents and Applications",
-      patents: ["Huaqiang Wu, Qi Qin, et al. Memristor-array-based precoding apparatus and signal processing method. CN114614865B (Granted, 2023).", "Huaqiang Wu, Qi Qin, et al. Mapping method and apparatus for signed parameters in memristor arrays. CN114863976B (Granted, 2024).", "Qingtian Zhang, Qi Qin, et al. On-chip training method and apparatus for memristor-based computing-in-memory using low-rank matrix decomposition. CN118821884B (Granted, 2026).", "Bin Gao, Qi Qin, et al. Baseband chip, hybrid precoding method, and terminal device. PCT/CN2023/106131 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating computational-result offsets in a compute-in-memory device and the device. PCT/CN2024/073805 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating offset of computation result in computing-in-memory apparatus, electronic device, and storage medium. U.S. application 19/581,685 (National stage application, 2026)."],
-      equalNote: "† Equal contribution. Citation metrics were checked on 4 November 2026.",
+      equalNote: "† Equal contribution.",
       footer: (y) => `© ${y} Qi Qin. All rights reserved.`
     },
     zh: {
@@ -305,7 +301,7 @@
   "2020–2025 清华大学，集成电路科学与工程，博士",
   "2016–2020 山东大学，通信工程，学士"
 ],
-      pubsTitle: "论文与专利",
+      pubsTitle: "学术论文",
       journalsTitle: '期刊论文',
       conferencesTitle: '会议论文',
       journals: [
@@ -491,11 +487,7 @@
 ],
       experienceTitle: "科研工作经历",
       experience: ["2025年至今 · 清华大学集成电路学院，博士后"],
-      metrics: "总引用 1,101 · h指数 12 · i10指数 14",
-      metricsDate: "Google Scholar · 2026年11月4日",
-      patentsTitle: "授权专利与国际申请",
-      patents: ["Huaqiang Wu, Qi Qin, et al. Memristor-array-based precoding apparatus and signal processing method. CN114614865B (Granted, 2023).", "Huaqiang Wu, Qi Qin, et al. Mapping method and apparatus for signed parameters in memristor arrays. CN114863976B (Granted, 2024).", "Qingtian Zhang, Qi Qin, et al. On-chip training method and apparatus for memristor-based computing-in-memory using low-rank matrix decomposition. CN118821884B (Granted, 2026).", "Bin Gao, Qi Qin, et al. Baseband chip, hybrid precoding method, and terminal device. PCT/CN2023/106131 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating computational-result offsets in a compute-in-memory device and the device. PCT/CN2024/073805 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating offset of computation result in computing-in-memory apparatus, electronic device, and storage medium. U.S. application 19/581,685 (National stage application, 2026)."],
-      equalNote: "† 表示共同第一作者。引用指标核对日期：2026年11月4日。",
+      equalNote: "† 表示共同第一作者。",
       footer: (y) => `© ${y} 秦琦. 保留所有权利.`
     }
   };
@@ -670,8 +662,6 @@
     els.affiliation.textContent = t.affiliation;
     els.emailLabel.textContent = t.emailLabel;
 
-    const metrics = $('profile-metrics');
-    if (metrics) metrics.innerHTML = `<a href="https://scholar.google.com/citations?user=krv0LagAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">${escapeHtml(t.metrics)}</a><small>${escapeHtml(t.metricsDate)}</small>`;
     // 社交本地化
     applySocialLocalization(t);
     applyNavLocalization(t);
@@ -702,9 +692,7 @@
     }
 
     if (page === 'pubs') {
-      if ($('patents-title')) $('patents-title').textContent = t.patentsTitle;
       if ($('publication-note')) $('publication-note').textContent = t.equalNote;
-      if ($('patents-list')) $('patents-list').innerHTML = t.patents.map(p => `<li>${escapeHtml(p).replace(/Qi Qin/g, '<strong>Qi Qin</strong>')}</li>`).join('');
       if (els.pubsTitle) els.pubsTitle.textContent = t.pubsTitle;
       if (els.journalsTitle) els.journalsTitle.textContent = t.journalsTitle;
       const journalsSorted = [...t.journals].sort((a,b) => Number(b.year) - Number(a.year));
