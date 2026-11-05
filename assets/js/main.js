@@ -4,7 +4,7 @@
   const i18n = {
     en: {
       htmlLang: 'en',
-      title: 'Qi Qin - Homepage',
+      title: "Qi Qin | Tsinghua University | Computing-in-Memory",
       toggle: '中文',
       name: 'Qi Qin',
       role: 'Postdoctoral Researcher',
@@ -50,7 +50,7 @@
   }
 ],
       bioTitle: 'Biography',
-      bioP1: "Qi Qin is a postdoctoral researcher at the School of Integrated Circuits, Tsinghua University, working with <a href=\"https://scholar.google.com/citations?user=czP0vJoAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Bin Gao</a>. He received his Ph.D. in Integrated Circuits Science and Engineering from Tsinghua University in 2025 and his B.Eng. in Communication Engineering from Shandong University in 2020.",
+      bioP1: "Qi Qin (秦琦) is a postdoctoral researcher at the School of Integrated Circuits, Tsinghua University, working with <a href=\"https://scholar.google.com/citations?user=czP0vJoAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Bin Gao</a>. He received his Ph.D. in Integrated Circuits Science and Engineering from Tsinghua University in 2025 and his B.Eng. in Communication Engineering from Shandong University in 2020.",
       bioP2: "His research focuses on computing-in-memory chips and systems for on-chip learning, neuromorphic computing and adaptive edge intelligence, and memory-centric architectures for efficient large language model inference.",
       eduTitle: 'Education',
       edu: [
@@ -492,8 +492,51 @@
     }
   };
 
-  // 状态：读取持久化语言（默认英文）
-  let lang = (typeof localStorage !== 'undefined' && localStorage.getItem('lang')) || 'en';
+  // Search metadata follows the displayed language.
+  const pageMetadata = {
+  "en": {
+    "home": {
+      "title": "Qi Qin | Tsinghua University | Computing-in-Memory",
+      "description": "Qi Qin (秦琦), postdoctoral researcher at the School of Integrated Circuits, Tsinghua University. Research on computing-in-memory, on-chip learning and AI hardware."
+    },
+    "pubs": {
+      "title": "Qi Qin | Publications | Tsinghua University",
+      "description": "Publications by Qi Qin (秦琦), Tsinghua University, on memristor-based computing-in-memory, on-chip learning, neuromorphic computing and AI hardware."
+    },
+    "advice": {
+      "title": "Qi Qin | Advice | Tsinghua University",
+      "description": "Personal reflections by Qi Qin (秦琦), a postdoctoral researcher at Tsinghua University, on long-term goals, iteration and learning."
+    },
+    "gallery": {
+      "title": "Qi Qin | Gallery | Tsinghua University",
+      "description": "Academic and personal photographs from Qi Qin (秦琦), a postdoctoral researcher at the School of Integrated Circuits, Tsinghua University."
+    }
+  },
+  "zh": {
+    "home": {
+      "title": "秦琦 Qi Qin | 清华大学 | 存算一体与片上学习",
+      "description": "秦琦（Qi Qin），清华大学集成电路学院博士后。研究方向包括面向片上学习的存算一体芯片与系统、类脑计算、自适应边缘智能和大语言模型推理架构。"
+    },
+    "pubs": {
+      "title": "秦琦 Qi Qin | 学术论文 | 清华大学",
+      "description": "清华大学集成电路学院秦琦（Qi Qin）的学术论文，涵盖忆阻器存算一体、片上学习、类脑计算和人工智能硬件。"
+    },
+    "advice": {
+      "title": "秦琦 Qi Qin | 个人思考 | 清华大学",
+      "description": "清华大学博士后秦琦（Qi Qin）关于长期目标、快速迭代与学习的个人思考。"
+    },
+    "gallery": {
+      "title": "秦琦 Qi Qin | 相册 | 清华大学",
+      "description": "清华大学集成电路学院博士后秦琦（Qi Qin）的学术活动与生活照片。"
+    }
+  }
+};
+
+  let lang = 'en';
+  try {
+    const storedLang = localStorage.getItem('lang');
+    if (storedLang === 'en' || storedLang === 'zh') lang = storedLang;
+  } catch (_) { /* Static English content remains available without browser storage. */ }
 
   // DOM 引用
   const $ = (id) => document.getElementById(id);
@@ -647,14 +690,21 @@
     const t = i18n[lang];
     els.html.lang = t.htmlLang;
     
-    // 动态标题设置
-    const titleText = page === 'pubs' ? 
-      (lang === 'en' ? 'Qi Qin - Publications' : '秦琦 - 论文') :
-      (page === 'gallery' ?
-        (lang === 'en' ? 'Qi Qin - Gallery' : '秦琦 - 相册') :
-        (page === 'advice' ? (lang === 'en' ? 'Qi Qin - Advice' : '秦琦 - 建议') : t.title));
-    els.title.textContent = titleText;
-    
+    const metadata = pageMetadata[lang][page];
+    els.title.textContent = metadata.title;
+    const searchTags = {
+      'meta[name="description"]': metadata.description,
+      'meta[property="og:title"]': metadata.title,
+      'meta[property="og:description"]': metadata.description,
+      'meta[property="og:locale"]': lang === 'en' ? 'en_US' : 'zh_CN',
+      'meta[name="twitter:title"]': metadata.title,
+      'meta[name="twitter:description"]': metadata.description
+    };
+    for (const [selector, content] of Object.entries(searchTags)) {
+      const tag = document.querySelector(selector);
+      if (tag) tag.setAttribute('content', content);
+    }
+
     els.toggle.textContent = t.toggle;
 
     els.name.textContent = t.name;
@@ -735,9 +785,7 @@
     toggleBtn.addEventListener('click', (e) => {
       e.preventDefault();
       lang = (lang === 'en') ? 'zh' : 'en';
-      if (typeof localStorage !== 'undefined') {
-        localStorage.setItem('lang', lang);
-      }
+      try { localStorage.setItem('lang', lang); } catch (_) { /* Language switching also works without persistence. */ }
       render();
     }, { passive: true });
   }
