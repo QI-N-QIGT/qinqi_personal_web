@@ -8,7 +8,7 @@
       toggle: '中文',
       name: 'Qi Qin',
       role: 'Postdoctoral Researcher',
-      affiliation: 'Tsinghua University',
+      affiliation: "School of Integrated Circuits, Tsinghua University",
       emailLabel: 'Email',
       socialAria: 'Social links',
       social: {
@@ -32,56 +32,222 @@
       },
       newsTitle: 'News',
       news: [
-        { date: '2025.7.03', text: 'Started postdoctoral research at Tsinghua University. ' },
-        { date: '2025.06.19', text: 'Received Ph.D. from the Institute for Integrated Circuits, Tsinghua University.' },
-        { date: '2025.05.17', text: 'Successfully defended my Ph.D. thesis.' }
-      ],
+  {
+    "date": "2026",
+    "text": "Our work on dynamics-enabled on-chip learning on a 28-nm RRAM synaptic chip has been accepted to IEDM 2026."
+  },
+  {
+    "date": "2026",
+    "text": "Our review on high-accuracy memristor-based analogue computing in memory was published in Nature Materials."
+  },
+  {
+    "date": "2025.07",
+    "text": "Started postdoctoral research at the School of Integrated Circuits, Tsinghua University."
+  },
+  {
+    "date": "2025.06",
+    "text": "Received my Ph.D. from Tsinghua University."
+  }
+],
       bioTitle: 'Biography',
-      bioP1: 'Qi Qin received the Ph.D. degree from the Institute for Integrated Circuits at Tsinghua University in 2025 and is currently a postdoctoral researcher at Tsinghua University. He is supervised by <a href="https://scholar.google.com/citations?user=czP0vJoAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Prof. B. Gao</a>.',
-      bioP2: 'His research interests include in-memory computing, efficient machine learning, AI accelerator architecture, edge learning and emerging memory technologies.',
+      bioP1: "Qi Qin is a postdoctoral researcher at the School of Integrated Circuits, Tsinghua University, working with <a href=\"https://scholar.google.com/citations?user=czP0vJoAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Prof. Bin Gao</a>. He received his Ph.D. in Integrated Circuits Science and Engineering from Tsinghua University in 2025 and his B.Eng. in Communication Engineering from Shandong University in 2020.",
+      bioP2: "His research focuses on computing-in-memory chips and systems for on-chip learning, neuromorphic computing and adaptive edge intelligence, and memory-centric architectures for efficient large language model inference.",
       eduTitle: 'Education',
       edu: [
-        '2020–2025 Ph.D. in Integrated Circuits Science and Engineering, Tsinghua University',
-        '2016–2020 B.Eng. in Electronics Science and Technology, Shandong University'
-      ],
-      pubsTitle: 'Selected Publications',
+  "2020–2025 Ph.D. in Integrated Circuits Science and Engineering, Tsinghua University",
+  "2016–2020 B.Eng. in Communication Engineering, Shandong University"
+],
+      pubsTitle: "Publications and Patents",
       journalsTitle: 'Journal Papers',
       conferencesTitle: 'Conference Papers',
       journals: [
-        { title: 'Edge learning using a fully integrated neuro-inspired memristor chip', authors: 'W Zhang, P Yao, B Gao, Q Liu, D Wu, Q Zhang, Y Li, Q Qin, J Li, Z Zhu, ...', venue: 'Science 381 (6663), 1205-1211', year: '2023', citations: '288' },
-        { title: 'Energy-efficient high-fidelity image reconstruction with memristor arrays for medical diagnosis', authors: 'H Zhao, Z Liu, J Tang, B Gao, Q Qin, J Li, Y Zhou, P Yao, Y Xi, Y Lin, ...', venue: 'Nature Communications 14 (1), 2276', year: '2023', citations: '64' },
-        { title: 'Monolithic 3D integration of analog RRAM‐based computing‐in‐memory and sensor for energy‐efficient near‐sensor computing', authors: 'Y Du, J Tang, Y Li, Y Xi, Y Li, J Li, H Huang, Q Qin, Q Zhang, B Gao, ...', venue: 'Advanced Materials 36 (22), 2302658', year: '2024', citations: '28' },
-        { title: 'A memristor-based adaptive neuromorphic decoder for brain–computer interfaces', authors: 'Z Liu, J Mei, J Tang, M Xu, B Gao, K Wang, S Ding, Q Liu, Q Qin, W Chen, ...', venue: 'Nature Electronics, 1-11', year: '2025', citations: '14' },
-        { title: 'Fully integrated 3‐D stackable CNTFET/RRAM 1T1R array as BEOL buffer macro for monolithic 3‐D integration with analog RRAM‐based computing‐in‐memory', authors: 'Y Zhang, Y Li, J Tang, L Gao, N Gao, H Xu, R An, Q Qin, Z Liu, D Wu, ...', venue: 'IEEE Transactions on Electron Devices 71 (5), 3343-3350', year: '2024', citations: '5' },
-        { title: 'A full-stack memristor-based computation-in-memory system with software-hardware co-development', authors: 'R Yu, Z Wang, Q Liu, B Gao, Z Hao, T Guo, S Ding, J Zhang, Q Qin, D Wu, ...', venue: 'Nature Communications 16 (1), 2123', year: '2025', citations: '2' },
-        { title: 'Federated learning using a memristor compute-in-memory chip with in situ physical unclonable function and true random number generator', authors: 'X Li, B Gao, Q Qin, P Yao, J Li, H Zhao, C Liu, Q Zhang, Z Hao, Y Li, ...', venue: 'Nature Electronics, 1-11', year: '2025', citations: '12' },
-        { title: 'Computational design of molecular transistor with van der Waals gating', authors: 'F Lu, Q Qin, Y Li, J Chen', venue: 'Applied Physics Express 13 (8), 085002', year: '2020', citations: '1' }
-      ],
+  {
+    "authors": "Zhixing Jiang, Han Zhao, Jianshi Tang, Yuyao Lu, Q Qin, et al.",
+    "title": "Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence",
+    "venue": "Nature Materials 25, 1110–1124 (2026)",
+    "status": "",
+    "year": "2026",
+    "doi": "https://doi.org/10.1038/s41563-026-02600-y"
+  },
+  {
+    "authors": "Xueqi Li, Bin Gao, Q Qin, et al.",
+    "title": "Federated learning using a memristor compute-in-memory chip with in situ physical unclonable function and true random number generator",
+    "venue": "Nature Electronics 8, 518–528 (2025)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41928-025-01390-6",
+    "year": "2025"
+  },
+  {
+    "authors": "Zhengwu Liu, Jie Mei, Jianshi Tang, Minpeng Xu, Bin Gao, Kun Wang, Sanchuang Ding, Qi Liu, Q Qin, et al.",
+    "title": "A memristor-based adaptive neuromorphic decoder for brain–computer interfaces",
+    "venue": "Nature Electronics 8, 362–372 (2025)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41928-025-01340-2",
+    "year": "2025"
+  },
+  {
+    "authors": "Ruihua Yu, Ze Wang, Qi Liu, Bin Gao, Zhenqi Hao, Tao Guo, Sanchuan Ding, Junyang Zhang, Q Qin, et al.",
+    "title": "A full-stack memristor-based computation-in-memory system with software-hardware co-development",
+    "venue": "Nature Communications 16, 2123 (2025)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41467-025-57183-0",
+    "year": "2025"
+  },
+  {
+    "authors": "Yudeng Lin, Qingtian Zhang, Bin Gao, Jianshi Tang, Han Zhao, Q Qin, et al.",
+    "title": "High-Efficient Memristor-Based Bayesian Convolutional Neural Networks for Out-of-Distribution Detection by Uncertainty Estimation",
+    "venue": "IEEE Transactions on Electron Devices 72, 206–214 (2025)",
+    "status": "",
+    "year": "2025",
+    "doi": "https://doi.org/10.1109/TED.2024.3497917"
+  },
+  {
+    "authors": "Songtao Wei, Peng Yao, Xinying Guo, Dong Wu, Lu Jie, Q Qin, et al.",
+    "title": "A 28nm Static-Power-Free Fully-Parallel RRAM-Based TD CIM Macro With 1982TOPS/W/bit for Edge Applications",
+    "venue": "IEEE Solid-State Circuits Letters 8, 21–24 (2025)",
+    "status": "",
+    "year": "2025",
+    "doi": "https://doi.org/10.1109/LSSC.2024.3520593"
+  },
+  {
+    "authors": "Yiwei Du, Jianshi Tang, Yijun Li, Yue Xi, Yuankun Li, Jiaming Li, Heyi Huang, Q Qin, et al.",
+    "title": "Monolithic 3D Integration of Analog RRAM-Based Computing-in-Memory and Sensor for Energy-Efficient Near-Sensor Computing",
+    "venue": "Advanced Materials 36, 2302658 (2024)",
+    "status": "",
+    "year": "2024",
+    "doi": "https://doi.org/10.1002/adma.202302658"
+  },
+  {
+    "authors": "Yibei Zhang, Yijun Li, Jianshi Tang, Lei Gao, Ningfei Gao, Haitao Xu, Ran An, Q Qin, et al.",
+    "title": "Fully Integrated 3-D Stackable CNTFET/RRAM 1T1R Array as BEOL Buffer Macro for Monolithic 3-D Integration With Analog RRAM-Based Computing-in-Memory",
+    "venue": "IEEE Transactions on Electron Devices 71, 3343–3350 (2024)",
+    "status": "",
+    "year": "2024",
+    "doi": "https://doi.org/10.1109/TED.2024.3379152"
+  },
+  {
+    "authors": "Yibei Zhang, Qingtian Zhang, Q Qin, et al.",
+    "title": "An RRAM retention prediction framework using a convolutional neural network based on relaxation behavior",
+    "venue": "Neuromorphic Computing and Engineering 3, 014011 (2023)",
+    "status": "",
+    "year": "2023",
+    "doi": "https://doi.org/10.1088/2634-4386/acb965"
+  },
+  {
+    "authors": "Han Zhao, Zhengwu Liu, Jianshi Tang, Bin Gao, Q Qin, et al.",
+    "title": "Energy-efficient high-fidelity image reconstruction with memristor arrays for medical diagnosis",
+    "venue": "Nature Communications 14, 2276 (2023)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41467-023-38021-7",
+    "year": "2023"
+  },
+  {
+    "authors": "Wenbin Zhang, Peng Yao, Bin Gao, Qi Liu, Dong Wu, Qingtian Zhang, Yuankun Li, Q Qin, et al.",
+    "title": "Edge learning using a fully integrated neuro-inspired memristor chip",
+    "venue": "Science 381, 1205–1211 (2023)",
+    "status": "",
+    "doi": "https://doi.org/10.1126/science.ade3483",
+    "year": "2023"
+  },
+  {
+    "authors": "Yudeng Lin, Jianshi Tang, Bin Gao, Q Qin, Qingtian Zhang, He Qian, and Huaqiang Wu.",
+    "title": "A High-Speed and High-Efficiency Diverse Error Margin Write-Verify Scheme for an RRAM-Based Neuromorphic Hardware Accelerator",
+    "venue": "IEEE Transactions on Circuits and Systems II: Express Briefs 70, 1366–1370 (2023)",
+    "status": "",
+    "year": "2023",
+    "doi": "https://doi.org/10.1109/TCSII.2022.3224470"
+  },
+  {
+    "authors": "Fei Lu†, Q Qin†, Yuan Li, and Jiezhi Chen.",
+    "title": "Computational design of molecular transistor with van der Waals gating",
+    "venue": "Applied Physics Express 13, 085002 (2020)",
+    "status": "",
+    "year": "2020",
+    "doi": "https://doi.org/10.35848/1882-0786/aba45a"
+  }
+],
       conferences: [
-        { title: 'A hybrid computing-in-memory architecture by monolithic 3D integration of BEOL CNT/IGZO-based CFET logic and analog RRAM', authors: 'R An, Y Li, J Tang, B Gao, Y Du, J Yao, Y Li, W Sun, H Zhao, J Li, Q Qin, ...', venue: '2022 International Electron Devices Meeting (IEDM), 18.1.1-18.1.4', year: '2022', citations: '36' },
-        { title: 'Hybrid precoding with a fully-parallel large-scale analog RRAM array for 5G/6G MIMO communication system', authors: 'Q Qin, B Gao, Q Liu, Z Liu, Y Lin, P Yao, Y Zhou, R Yu, Z Hao, J Tang, ...', venue: '2022 International Electron Devices Meeting (IEDM), 33.2.1-33.2.4', year: '2022', citations: '11' },
-        { title: 'First demonstration of homomorphic encryption using multi-functional RRAM arrays with a novel noise-modulation scheme', authors: 'X Li, B Gao, B Lin, R Yu, H Zhao, Z Wang, Q Qin, J Tang, Q Zhang, X Li, ...', venue: '2022 International Electron Devices Meeting (IEDM), 33.5.1-33.5.4', year: '2022', citations: '8' },
-        { title: '3D stackable CNTFET/RRAM 1T1R array with CNT CMOS peripheral circuits as BEOL buffer macro for monolithic 3-D integration with analog RRAM-based computing-in-memory', authors: 'Y Zhang, Y Li, J Tang, N Gao, L Gao, H Xu, R An, Q Qin, Z Liu, D Wu, ...', venue: '2023 International Electron Devices Meeting (IEDM), 1-4', year: '2023', citations: '4' },
-        { title: 'TID Radiation Impacts on Charge-trapping Macaroni 3D NAND Flash Memory', authors: 'Q Qin, F Wang, X Zhan, Y Li, J Chen', venue: '2020 IEEE International Symposium on the Physical and Failure Analysis of ...', year: '2020', citations: '2' },
-        { title: 'A Crossbar-wise IR-drop Compensation Schemes for 5G/6G Hybrid Precoding with Highly-parallel Analog RRAM Array', authors: 'Q Qin, Q Zhang, B Gao, J Tang, H Qian, H Wu', venue: '2023 Silicon Nanoelectronics Workshop (SNW), 45-46', year: '2023', citations: '0' }
-      ],
+  {
+    "authors": "Jingwen Cai†, Q Qin†, Peng Yao, et al.",
+    "title": "Dynamics-Enabled Brain-Inspired On-Chip Learning with Locality and Sparsity on a 28-nm RRAM Synaptic Chip",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2026",
+    "status": "accepted",
+    "year": "2026"
+  },
+  {
+    "authors": "Q Qin, Qingtian Zhang, Bin Gao, Jianshi Tang, He Qian, and Huaqiang Wu.",
+    "title": "A Crossbar-wise IR-drop Compensation Schemes for 5G/6G Hybrid Precoding with Highly-parallel Analog RRAM Array",
+    "venue": "IEEE Silicon Nanoelectronics Workshop (SNW), 2023",
+    "status": "",
+    "doi": "https://doi.org/10.23919/SNW57900.2023.10183930",
+    "year": "2023"
+  },
+  {
+    "authors": "Yibei Zhang, Yijun Li, Jianshi Tang, Ningfei Gao, Lei Gao, Haitao Xu, Ran An, Q Qin, et al.",
+    "title": "3D Stackable CNTFET/RRAM 1T1R Array with CNT CMOS Peripheral Circuits as BEOL Buffer Macro for Monolithic 3D Integration with Analog RRAM-based Computing-In-Memory",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2023",
+    "status": "",
+    "year": "2023",
+    "doi": "https://doi.org/10.1109/IEDM45741.2023.10413717"
+  },
+  {
+    "authors": "Q Qin, Bin Gao, Qi Liu, et al.",
+    "title": "Hybrid Precoding with a Fully-Parallel Large-Scale Analog RRAM Array for 5G/6G MIMO Communication System",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2022",
+    "status": "",
+    "doi": "https://doi.org/10.1109/IEDM45625.2022.10019426",
+    "year": "2022"
+  },
+  {
+    "authors": "Xueqi Li, Bin Gao, Bohan Lin, Ruihua Yu, Han Zhao, Ze Wang, Q Qin, et al.",
+    "title": "First Demonstration of Homomorphic Encryption Using Multi-Functional RRAM Arrays with a Novel Noise-Modulation Scheme",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2022",
+    "status": "",
+    "year": "2022",
+    "doi": "https://doi.org/10.1109/IEDM45625.2022.10019409"
+  },
+  {
+    "authors": "Ran An, Yijun Li, Jianshi Tang, Bin Gao, Yiwei Du, Jian Yao, Yuankun Li, Wen Sun, Han Zhao, Jiaming Li, Q Qin, et al.",
+    "title": "A Hybrid Computing-in-Memory Architecture by Monolithic 3D Integration of BEOL CNT/IGZO-Based CFET Logic and Analog RRAM",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2022",
+    "status": "",
+    "year": "2022",
+    "doi": "https://doi.org/10.1109/IEDM45625.2022.10019473"
+  },
+  {
+    "authors": "Q Qin, Fei Wang, Xuepeng Zhan, Yuan Li, and Jiezhi Chen.",
+    "title": "TID Radiation Impacts on Charge-trapping Macaroni 3D NAND Flash Memory",
+    "venue": "IEEE International Symposium on the Physical and Failure Analysis of Integrated Circuits (IPFA), 2020",
+    "status": "",
+    "year": "2020",
+    "doi": "https://doi.org/10.1109/IPFA49335.2020.9260906"
+  }
+],
       riTitle: 'Research Interests',
        ri: [
-         'Brain-inspired Learning System based on Memristors',
-         'Chip Architecture Design and Algorithm Improvement for LLM'
-       ],
+  "Computing-in-memory (CIM) chips and systems for on-chip learning",
+  "Neuromorphic computing and adaptive edge intelligence",
+  "Memory-centric architectures for efficient large language model inference"
+],
        talksTitle: 'Conferences & Presentations',
        talks: [
          'IEDM (Online), Dec. 2022 — Hybrid precoding with a fully-parallel large-scale analog RRAM array for 5G/6G MIMO communication system',
          'SNW (Kyoto, Japan), Jun. 2023 — A Crossbar-wise IR-drop Compensation Schemes for 5G/6G Hybrid Precoding with Highly-parallel Analog RRAM Array'
        ],
-       awardsTitle: 'Honor & Awards',
+       awardsTitle: "Honors and Awards",
       awards: [
-        'Outstanding Teaching Assistant Award of Tsinghua University, 2024',
-        'Tsinghua University Comprehensive Scholarship, 2024 & 2022',
-        'Shandong University Outstanding Graduate, 2020',
-        'Shandong University Outstanding Student, 2019 & 2017',
-      ],
+  "Outstanding Teaching Assistant Award, Tsinghua University, 2024",
+  "Comprehensive Scholarship, Tsinghua University, 2024 and 2022",
+  "Outstanding Graduate (2020) and Outstanding Student (2019, 2017), Shandong University",
+  "Excellent Student Scholarship and National Encouragement Scholarship, Shandong University, 2017"
+],
+      experienceTitle: "Research Experience",
+      experience: ["2025–Present · Postdoctoral Researcher, School of Integrated Circuits, Tsinghua University"],
+      metrics: "1,101 citations · h-index: 12 · i10-index: 14",
+      metricsDate: "Google Scholar · 4 November 2026",
+      patentsTitle: "Selected Patents and Applications",
+      patents: ["Huaqiang Wu, Qi Qin, et al. Memristor-array-based precoding apparatus and signal processing method. CN114614865B (Granted, 2023).", "Huaqiang Wu, Qi Qin, et al. Mapping method and apparatus for signed parameters in memristor arrays. CN114863976B (Granted, 2024).", "Qingtian Zhang, Qi Qin, et al. On-chip training method and apparatus for memristor-based computing-in-memory using low-rank matrix decomposition. CN118821884B (Granted, 2026).", "Bin Gao, Qi Qin, et al. Baseband chip, hybrid precoding method, and terminal device. PCT/CN2023/106131 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating computational-result offsets in a compute-in-memory device and the device. PCT/CN2024/073805 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating offset of computation result in computing-in-memory apparatus, electronic device, and storage medium. U.S. application 19/581,685 (National stage application, 2026)."],
+      equalNote: "† Equal contribution. Citation metrics were checked on 4 November 2026.",
       footer: (y) => `© ${y} Qi Qin. All rights reserved.`
     },
     zh: {
@@ -90,7 +256,7 @@
       toggle: 'English',
       name: '秦琦',
       role: '博士后研究员',
-      affiliation: '清华大学',
+      affiliation: "清华大学集成电路学院",
       emailLabel: '邮箱',
       socialAria: '社交链接',
       social: {
@@ -114,56 +280,222 @@
       },
       newsTitle: '最新动态',
       news: [
-        { date: '2025.7.03', text: '在清华大学开始博士后研究工作。' },
-        { date: '2025.06.19', text: '获得清华大学集成电路学院博士学位。' },
-        { date: '2025.05.17', text: '博士论文答辩顺利通过。' }
-      ],
+  {
+    "date": "2026",
+    "text": "关于28 nm RRAM突触芯片上器件动态驱动片上学习的工作被IEDM 2026录用。"
+  },
+  {
+    "date": "2026",
+    "text": "关于高精度忆阻器模拟存算一体的综述发表于Nature Materials。"
+  },
+  {
+    "date": "2025.07",
+    "text": "在清华大学集成电路学院开始博士后研究工作。"
+  },
+  {
+    "date": "2025.06",
+    "text": "获得清华大学博士学位。"
+  }
+],
       bioTitle: '个人简介',
-      bioP1: '秦琦于2025年获得清华大学集成电路学院博士学位，现为清华大学博士后研究员。导师为<a href="https://scholar.google.com/citations?user=czP0vJoAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">高滨教授</a>。',
-      bioP2: '研究兴趣包括存算一体、高效机器学习、AI 加速器架构、边缘学习以及新型存储器技术。',
+      bioP1: "秦琦现为清华大学集成电路学院博士后，合作导师为<a href=\"https://scholar.google.com/citations?user=czP0vJoAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">高滨教授</a>。2025年获得清华大学集成电路科学与工程博士学位，2020年获得山东大学通信工程学士学位。",
+      bioP2: "研究聚焦面向片上学习的存算一体芯片与系统、类脑计算与自适应边缘智能，以及面向高效大语言模型推理的存储中心计算架构。",
       eduTitle: '教育经历',
       edu: [
-        '2020–2025 清华大学 集成电路科学与工程 博士',
-        '2016–2020 山东大学 电子科学与技术 学士'
-      ],
-      pubsTitle: '主要论文',
+  "2020–2025 清华大学，集成电路科学与工程，博士",
+  "2016–2020 山东大学，通信工程，学士"
+],
+      pubsTitle: "论文与专利",
       journalsTitle: '期刊论文',
       conferencesTitle: '会议论文',
       journals: [
-        { title: 'Edge learning using a fully integrated neuro-inspired memristor chip', authors: 'W Zhang, P Yao, B Gao, Q Liu, D Wu, Q Zhang, Y Li, Q Qin, J Li, Z Zhu, ...', venue: 'Science 381 (6663), 1205-1211', year: '2023', citations: '288' },
-        { title: 'Energy-efficient high-fidelity image reconstruction with memristor arrays for medical diagnosis', authors: 'H Zhao, Z Liu, J Tang, B Gao, Q Qin, J Li, Y Zhou, P Yao, Y Xi, Y Lin, ...', venue: 'Nature Communications 14 (1), 2276', year: '2023', citations: '64' },
-        { title: 'Monolithic 3D integration of analog RRAM‐based computing‐in‐memory and sensor for energy‐efficient near‐sensor computing', authors: 'Y Du, J Tang, Y Li, Y Xi, Y Li, J Li, H Huang, Q Qin, Q Zhang, B Gao, ...', venue: 'Advanced Materials 36 (22), 2302658', year: '2024', citations: '28' },
-        { title: 'A memristor-based adaptive neuromorphic decoder for brain–computer interfaces', authors: 'Z Liu, J Mei, J Tang, M Xu, B Gao, K Wang, S Ding, Q Liu, Q Qin, W Chen, ...', venue: 'Nature Electronics, 1-11', year: '2025', citations: '14' },
-        { title: 'Fully integrated 3‐D stackable CNTFET/RRAM 1T1R array as BEOL buffer macro for monolithic 3‐D integration with analog RRAM‐based computing‐in‐memory', authors: 'Y Zhang, Y Li, J Tang, L Gao, N Gao, H Xu, R An, Q Qin, Z Liu, D Wu, ...', venue: 'IEEE Transactions on Electron Devices 71 (5), 3343-3350', year: '2024', citations: '5' },
-        { title: 'A full-stack memristor-based computation-in-memory system with software-hardware co-development', authors: 'R Yu, Z Wang, Q Liu, B Gao, Z Hao, T Guo, S Ding, J Zhang, Q Qin, D Wu, ...', venue: 'Nature Communications 16 (1), 2123', year: '2025', citations: '2' },
-        { title: 'Federated learning using a memristor compute-in-memory chip with in situ physical unclonable function and true random number generator', authors: 'X Li, B Gao, Q Qin, P Yao, J Li, H Zhao, C Liu, Q Zhang, Z Hao, Y Li, ...', venue: 'Nature Electronics, 1-11', year: '2025', citations: '12' },
-        { title: 'Computational design of molecular transistor with van der Waals gating', authors: 'F Lu, Q Qin, Y Li, J Chen', venue: 'Applied Physics Express 13 (8), 085002', year: '2020', citations: '1' }
-      ],
+  {
+    "authors": "Zhixing Jiang, Han Zhao, Jianshi Tang, Yuyao Lu, Q Qin, et al.",
+    "title": "Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence",
+    "venue": "Nature Materials 25, 1110–1124 (2026)",
+    "status": "",
+    "year": "2026",
+    "doi": "https://doi.org/10.1038/s41563-026-02600-y"
+  },
+  {
+    "authors": "Xueqi Li, Bin Gao, Q Qin, et al.",
+    "title": "Federated learning using a memristor compute-in-memory chip with in situ physical unclonable function and true random number generator",
+    "venue": "Nature Electronics 8, 518–528 (2025)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41928-025-01390-6",
+    "year": "2025"
+  },
+  {
+    "authors": "Zhengwu Liu, Jie Mei, Jianshi Tang, Minpeng Xu, Bin Gao, Kun Wang, Sanchuang Ding, Qi Liu, Q Qin, et al.",
+    "title": "A memristor-based adaptive neuromorphic decoder for brain–computer interfaces",
+    "venue": "Nature Electronics 8, 362–372 (2025)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41928-025-01340-2",
+    "year": "2025"
+  },
+  {
+    "authors": "Ruihua Yu, Ze Wang, Qi Liu, Bin Gao, Zhenqi Hao, Tao Guo, Sanchuan Ding, Junyang Zhang, Q Qin, et al.",
+    "title": "A full-stack memristor-based computation-in-memory system with software-hardware co-development",
+    "venue": "Nature Communications 16, 2123 (2025)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41467-025-57183-0",
+    "year": "2025"
+  },
+  {
+    "authors": "Yudeng Lin, Qingtian Zhang, Bin Gao, Jianshi Tang, Han Zhao, Q Qin, et al.",
+    "title": "High-Efficient Memristor-Based Bayesian Convolutional Neural Networks for Out-of-Distribution Detection by Uncertainty Estimation",
+    "venue": "IEEE Transactions on Electron Devices 72, 206–214 (2025)",
+    "status": "",
+    "year": "2025",
+    "doi": "https://doi.org/10.1109/TED.2024.3497917"
+  },
+  {
+    "authors": "Songtao Wei, Peng Yao, Xinying Guo, Dong Wu, Lu Jie, Q Qin, et al.",
+    "title": "A 28nm Static-Power-Free Fully-Parallel RRAM-Based TD CIM Macro With 1982TOPS/W/bit for Edge Applications",
+    "venue": "IEEE Solid-State Circuits Letters 8, 21–24 (2025)",
+    "status": "",
+    "year": "2025",
+    "doi": "https://doi.org/10.1109/LSSC.2024.3520593"
+  },
+  {
+    "authors": "Yiwei Du, Jianshi Tang, Yijun Li, Yue Xi, Yuankun Li, Jiaming Li, Heyi Huang, Q Qin, et al.",
+    "title": "Monolithic 3D Integration of Analog RRAM-Based Computing-in-Memory and Sensor for Energy-Efficient Near-Sensor Computing",
+    "venue": "Advanced Materials 36, 2302658 (2024)",
+    "status": "",
+    "year": "2024",
+    "doi": "https://doi.org/10.1002/adma.202302658"
+  },
+  {
+    "authors": "Yibei Zhang, Yijun Li, Jianshi Tang, Lei Gao, Ningfei Gao, Haitao Xu, Ran An, Q Qin, et al.",
+    "title": "Fully Integrated 3-D Stackable CNTFET/RRAM 1T1R Array as BEOL Buffer Macro for Monolithic 3-D Integration With Analog RRAM-Based Computing-in-Memory",
+    "venue": "IEEE Transactions on Electron Devices 71, 3343–3350 (2024)",
+    "status": "",
+    "year": "2024",
+    "doi": "https://doi.org/10.1109/TED.2024.3379152"
+  },
+  {
+    "authors": "Yibei Zhang, Qingtian Zhang, Q Qin, et al.",
+    "title": "An RRAM retention prediction framework using a convolutional neural network based on relaxation behavior",
+    "venue": "Neuromorphic Computing and Engineering 3, 014011 (2023)",
+    "status": "",
+    "year": "2023",
+    "doi": "https://doi.org/10.1088/2634-4386/acb965"
+  },
+  {
+    "authors": "Han Zhao, Zhengwu Liu, Jianshi Tang, Bin Gao, Q Qin, et al.",
+    "title": "Energy-efficient high-fidelity image reconstruction with memristor arrays for medical diagnosis",
+    "venue": "Nature Communications 14, 2276 (2023)",
+    "status": "",
+    "doi": "https://doi.org/10.1038/s41467-023-38021-7",
+    "year": "2023"
+  },
+  {
+    "authors": "Wenbin Zhang, Peng Yao, Bin Gao, Qi Liu, Dong Wu, Qingtian Zhang, Yuankun Li, Q Qin, et al.",
+    "title": "Edge learning using a fully integrated neuro-inspired memristor chip",
+    "venue": "Science 381, 1205–1211 (2023)",
+    "status": "",
+    "doi": "https://doi.org/10.1126/science.ade3483",
+    "year": "2023"
+  },
+  {
+    "authors": "Yudeng Lin, Jianshi Tang, Bin Gao, Q Qin, Qingtian Zhang, He Qian, and Huaqiang Wu.",
+    "title": "A High-Speed and High-Efficiency Diverse Error Margin Write-Verify Scheme for an RRAM-Based Neuromorphic Hardware Accelerator",
+    "venue": "IEEE Transactions on Circuits and Systems II: Express Briefs 70, 1366–1370 (2023)",
+    "status": "",
+    "year": "2023",
+    "doi": "https://doi.org/10.1109/TCSII.2022.3224470"
+  },
+  {
+    "authors": "Fei Lu†, Q Qin†, Yuan Li, and Jiezhi Chen.",
+    "title": "Computational design of molecular transistor with van der Waals gating",
+    "venue": "Applied Physics Express 13, 085002 (2020)",
+    "status": "",
+    "year": "2020",
+    "doi": "https://doi.org/10.35848/1882-0786/aba45a"
+  }
+],
       conferences: [
-        { title: 'A hybrid computing-in-memory architecture by monolithic 3D integration of BEOL CNT/IGZO-based CFET logic and analog RRAM', authors: 'R An, Y Li, J Tang, B Gao, Y Du, J Yao, Y Li, W Sun, H Zhao, J Li, Q Qin, ...', venue: '2022 International Electron Devices Meeting (IEDM), 18.1.1-18.1.4', year: '2022', citations: '36' },
-        { title: 'Hybrid precoding with a fully-parallel large-scale analog RRAM array for 5G/6G MIMO communication system', authors: 'Q Qin, B Gao, Q Liu, Z Liu, Y Lin, P Yao, Y Zhou, R Yu, Z Hao, J Tang, ...', venue: '2022 International Electron Devices Meeting (IEDM), 33.2.1-33.2.4', year: '2022', citations: '11' },
-        { title: 'First demonstration of homomorphic encryption using multi-functional RRAM arrays with a novel noise-modulation scheme', authors: 'X Li, B Gao, B Lin, R Yu, H Zhao, Z Wang, Q Qin, J Tang, Q Zhang, X Li, ...', venue: '2022 International Electron Devices Meeting (IEDM), 33.5.1-33.5.4', year: '2022', citations: '8' },
-        { title: '3D stackable CNTFET/RRAM 1T1R array with CNT CMOS peripheral circuits as BEOL buffer macro for monolithic 3-D integration with analog RRAM-based computing-in-memory', authors: 'Y Zhang, Y Li, J Tang, N Gao, L Gao, H Xu, R An, Q Qin, Z Liu, D Wu, ...', venue: '2023 International Electron Devices Meeting (IEDM), 1-4', year: '2023', citations: '4' },
-        { title: 'TID Radiation Impacts on Charge-trapping Macaroni 3D NAND Flash Memory', authors: 'Q Qin, F Wang, X Zhan, Y Li, J Chen', venue: '2020 IEEE International Symposium on the Physical and Failure Analysis of ...', year: '2020', citations: '2' },
-        { title: 'A Crossbar-wise IR-drop Compensation Schemes for 5G/6G Hybrid Precoding with Highly-parallel Analog RRAM Array', authors: 'Q Qin, Q Zhang, B Gao, J Tang, H Qian, H Wu', venue: '2023 Silicon Nanoelectronics Workshop (SNW), 45-46', year: '2023', citations: '0' }
-      ],
+  {
+    "authors": "Jingwen Cai†, Q Qin†, Peng Yao, et al.",
+    "title": "Dynamics-Enabled Brain-Inspired On-Chip Learning with Locality and Sparsity on a 28-nm RRAM Synaptic Chip",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2026",
+    "status": "accepted",
+    "year": "2026"
+  },
+  {
+    "authors": "Q Qin, Qingtian Zhang, Bin Gao, Jianshi Tang, He Qian, and Huaqiang Wu.",
+    "title": "A Crossbar-wise IR-drop Compensation Schemes for 5G/6G Hybrid Precoding with Highly-parallel Analog RRAM Array",
+    "venue": "IEEE Silicon Nanoelectronics Workshop (SNW), 2023",
+    "status": "",
+    "doi": "https://doi.org/10.23919/SNW57900.2023.10183930",
+    "year": "2023"
+  },
+  {
+    "authors": "Yibei Zhang, Yijun Li, Jianshi Tang, Ningfei Gao, Lei Gao, Haitao Xu, Ran An, Q Qin, et al.",
+    "title": "3D Stackable CNTFET/RRAM 1T1R Array with CNT CMOS Peripheral Circuits as BEOL Buffer Macro for Monolithic 3D Integration with Analog RRAM-based Computing-In-Memory",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2023",
+    "status": "",
+    "year": "2023",
+    "doi": "https://doi.org/10.1109/IEDM45741.2023.10413717"
+  },
+  {
+    "authors": "Q Qin, Bin Gao, Qi Liu, et al.",
+    "title": "Hybrid Precoding with a Fully-Parallel Large-Scale Analog RRAM Array for 5G/6G MIMO Communication System",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2022",
+    "status": "",
+    "doi": "https://doi.org/10.1109/IEDM45625.2022.10019426",
+    "year": "2022"
+  },
+  {
+    "authors": "Xueqi Li, Bin Gao, Bohan Lin, Ruihua Yu, Han Zhao, Ze Wang, Q Qin, et al.",
+    "title": "First Demonstration of Homomorphic Encryption Using Multi-Functional RRAM Arrays with a Novel Noise-Modulation Scheme",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2022",
+    "status": "",
+    "year": "2022",
+    "doi": "https://doi.org/10.1109/IEDM45625.2022.10019409"
+  },
+  {
+    "authors": "Ran An, Yijun Li, Jianshi Tang, Bin Gao, Yiwei Du, Jian Yao, Yuankun Li, Wen Sun, Han Zhao, Jiaming Li, Q Qin, et al.",
+    "title": "A Hybrid Computing-in-Memory Architecture by Monolithic 3D Integration of BEOL CNT/IGZO-Based CFET Logic and Analog RRAM",
+    "venue": "IEEE International Electron Devices Meeting (IEDM), 2022",
+    "status": "",
+    "year": "2022",
+    "doi": "https://doi.org/10.1109/IEDM45625.2022.10019473"
+  },
+  {
+    "authors": "Q Qin, Fei Wang, Xuepeng Zhan, Yuan Li, and Jiezhi Chen.",
+    "title": "TID Radiation Impacts on Charge-trapping Macaroni 3D NAND Flash Memory",
+    "venue": "IEEE International Symposium on the Physical and Failure Analysis of Integrated Circuits (IPFA), 2020",
+    "status": "",
+    "year": "2020",
+    "doi": "https://doi.org/10.1109/IPFA49335.2020.9260906"
+  }
+],
       riTitle: '研究方向',
       ri: [
-        '基于忆阻器的类脑学习系统',
-        '大语言模型的架构设计与算法改进'
-      ],
+  "面向片上学习的存算一体芯片与系统",
+  "类脑计算与自适应边缘智能",
+  "面向高效大语言模型推理的存储中心计算架构"
+],
       talksTitle: '学术会议与报告',
       talks: [
         'IEDM（线上），2022年12月 — Hybrid precoding with a fully-parallel large-scale analog RRAM array for 5G/6G MIMO communication system',
         'SNW（日本京都），2023年6月 — A Crossbar-wise IR-drop Compensation Schemes for 5G/6G Hybrid Precoding with Highly-parallel Analog RRAM Array'
       ],
-      awardsTitle: '获奖情况',
+      awardsTitle: "荣誉与奖励",
       awards: [
-        '清华大学优秀助教奖，2024年',
-        '清华大学综合奖学金，2024年与2022年',
-        '山东大学优秀毕业生，2020年',
-        '山东大学优秀学生，2019年与2017年',
-      ],
+  "清华大学优秀助教奖，2024年",
+  "清华大学综合奖学金，2024年、2022年",
+  "山东大学优秀毕业生（2020年）、优秀学生（2019年、2017年）",
+  "山东大学优秀学生奖学金、国家励志奖学金，2017年"
+],
+      experienceTitle: "科研工作经历",
+      experience: ["2025年至今 · 清华大学集成电路学院，博士后"],
+      metrics: "总引用 1,101 · h指数 12 · i10指数 14",
+      metricsDate: "Google Scholar · 2026年11月4日",
+      patentsTitle: "授权专利与国际申请",
+      patents: ["Huaqiang Wu, Qi Qin, et al. Memristor-array-based precoding apparatus and signal processing method. CN114614865B (Granted, 2023).", "Huaqiang Wu, Qi Qin, et al. Mapping method and apparatus for signed parameters in memristor arrays. CN114863976B (Granted, 2024).", "Qingtian Zhang, Qi Qin, et al. On-chip training method and apparatus for memristor-based computing-in-memory using low-rank matrix decomposition. CN118821884B (Granted, 2026).", "Bin Gao, Qi Qin, et al. Baseband chip, hybrid precoding method, and terminal device. PCT/CN2023/106131 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating computational-result offsets in a compute-in-memory device and the device. PCT/CN2024/073805 (PCT application).", "Qingtian Zhang, Qi Qin, et al. Method for compensating offset of computation result in computing-in-memory apparatus, electronic device, and storage medium. U.S. application 19/581,685 (National stage application, 2026)."],
+      equalNote: "† 表示共同第一作者。引用指标核对日期：2026年11月4日。",
       footer: (y) => `© ${y} 秦琦. 保留所有权利.`
     }
   };
@@ -261,6 +593,7 @@
   // 根据常见期刊/会议名称返回更友好的缩写
   function getVenueAbbrev(baseName, original) {
     const presets = [
+      { re: /nature materials/i, abbr: 'NM' },
       { re: /nature electronics/i, abbr: 'NE' },
       { re: /nature communications/i, abbr: 'NC' },
       { re: /advanced materials/i, abbr: 'AM' },
@@ -296,22 +629,19 @@
     return ac2.length <= 1 ? baseName : ac2;
   }
 
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
   function formatPublication(pub) {
-    const baseName = cleanVenueName(pub.venue);
-    const abbr = getVenueAbbrev(baseName, pub.venue);
-    const yy = String(pub.year).slice(-2).padStart(2, '0');
-    const prefix = (lang === 'en')
-      ? `[${abbr} '${yy}]`
-      : `【${abbr}‘${yy}】`;
-    // 将作者中的“Q Qin”加粗
-    const authorsHtml = (pub.authors || '').replace(/\bQ Qin\b/g, '<strong>Q Qin</strong>');
-    return `
-      <div class="publication-item">
-        <p><strong>${prefix} ${pub.title}</strong></p>
-        <p class="pub-authors">${authorsHtml}</p>
-        <p class="pub-venue">${baseName}, ${pub.year} <span class="citation-count">[Citations: ${pub.citations}]</span></p>
-      </div>
-    `;
+    const abbr = getVenueAbbrev(cleanVenueName(pub.venue), pub.venue);
+    const prefix = `[${abbr} '${String(pub.year).slice(-2)}]`;
+    const authors = escapeHtml(pub.authors).replace(/\bQ Qin(†)?/g, '<strong>Q Qin$1</strong>');
+    const title = escapeHtml(pub.title);
+    const link = pub.doi ? `<a href="${escapeHtml(pub.doi)}" target="_blank" rel="noopener noreferrer">${title}</a>` : title;
+    const status = pub.status === 'accepted' ? (lang === 'en' ? ' · Accepted' : ' · 已录用') : '';
+    const doi = pub.doi ? `<p class="pub-doi"><a href="${escapeHtml(pub.doi)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pub.doi)}</a></p>` : '';
+    return `<article class="publication-item"><p><strong>${prefix} ${link}</strong></p><p class="pub-authors">${authors}</p><p class="pub-venue">${escapeHtml(pub.venue)}${status}</p>${doi}</article>`;
   }
 
   function applyNavLocalization(t) {
@@ -340,6 +670,8 @@
     els.affiliation.textContent = t.affiliation;
     els.emailLabel.textContent = t.emailLabel;
 
+    const metrics = $('profile-metrics');
+    if (metrics) metrics.innerHTML = `<a href="https://scholar.google.com/citations?user=krv0LagAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">${escapeHtml(t.metrics)}</a><small>${escapeHtml(t.metricsDate)}</small>`;
     // 社交本地化
     applySocialLocalization(t);
     applyNavLocalization(t);
@@ -352,6 +684,8 @@
       if (els.bioP1) els.bioP1.innerHTML = t.bioP1;
       if (els.bioP2) els.bioP2.textContent = t.bioP2;
 
+      if ($('experience-title')) $('experience-title').textContent = t.experienceTitle;
+      if ($('experience-list')) $('experience-list').innerHTML = t.experience.map(x => `<li>${escapeHtml(x)}</li>`).join('');
       // 教育经历
       if (els.eduTitle && t.eduTitle) els.eduTitle.textContent = t.eduTitle;
       if (els.eduList && Array.isArray(t.edu)) els.eduList.innerHTML = t.edu.map(x => `<li>${x}</li>`).join('');
@@ -368,6 +702,9 @@
     }
 
     if (page === 'pubs') {
+      if ($('patents-title')) $('patents-title').textContent = t.patentsTitle;
+      if ($('publication-note')) $('publication-note').textContent = t.equalNote;
+      if ($('patents-list')) $('patents-list').innerHTML = t.patents.map(p => `<li>${escapeHtml(p).replace(/Qi Qin/g, '<strong>Qi Qin</strong>')}</li>`).join('');
       if (els.pubsTitle) els.pubsTitle.textContent = t.pubsTitle;
       if (els.journalsTitle) els.journalsTitle.textContent = t.journalsTitle;
       const journalsSorted = [...t.journals].sort((a,b) => Number(b.year) - Number(a.year));
