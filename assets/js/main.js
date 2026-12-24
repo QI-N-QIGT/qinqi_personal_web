@@ -33,6 +33,10 @@
       newsTitle: 'News',
       news: [
   {
+    "date": "2026.12",
+    "text": "Our work on extending RRAM weak-update endurance through stuck-triggered SET/RESET recovery for continual on-chip learning has been accepted to IEEE EDTM 2027 (oral presentation)."
+  },
+  {
     "date": "2026",
     "text": "Our work on dynamics-enabled on-chip learning on a 28-nm RRAM synaptic chip has been accepted to IEDM 2026."
   },
@@ -276,6 +280,10 @@
       },
       newsTitle: '最新动态',
       news: [
+  {
+    "date": "2026.12",
+    "text": "关于通过卡滞触发的SET/RESET恢复提升RRAM弱更新耐久性、支持持续片上学习的工作被IEEE EDTM 2027录用（口头报告）。"
+  },
   {
     "date": "2026",
     "text": "关于28 nm RRAM突触芯片上器件动态驱动片上学习的工作被IEDM 2026录用。"
