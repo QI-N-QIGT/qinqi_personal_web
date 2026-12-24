@@ -1,4 +1,4 @@
-// Both languages are static HTML. Only regenerate the search metadata and sitemap.
+// Both languages use static HTML. Refresh news markers, search metadata and sitemap.
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
@@ -27,6 +27,12 @@ for (const page of pages) {
   const key = page.split('.')[0];
   const home = key === 'index';
   const zh = page.endsWith('.zh.html');
+  // Mark a paper announcement with <li data-paper="publication-id"> in each language.
+  // Keep career updates unmarked and avoid duplicating emoji on subsequent builds.
+  if (home) {
+    html = html.replace(/<li data-paper="[^"]+">[\s\S]*?<\/li>/g, item =>
+      item.includes('🎉') ? item : item.replace('</p>', '<span aria-hidden="true">&nbsp;🎉</span></p>'));
+  }
   const enUrl = home ? siteUrl : siteUrl + key + '.html';
   const zhUrl = siteUrl + key + '.zh.html';
   const url = zh ? zhUrl : enUrl;

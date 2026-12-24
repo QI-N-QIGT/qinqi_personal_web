@@ -11,21 +11,23 @@ h1{font-size:2rem;letter-spacing:-.014em;font-weight:625}
 h2{font-size:1.5rem;letter-spacing:-.003em;display:inline-block;margin:24px 0 8px;border-bottom:2px solid;padding-bottom:4px}
 h3{font-size:1rem}
 a{color:var(--blue);text-decoration:none;transition:color var(--ease),background-color var(--ease),border-color var(--ease),box-shadow var(--ease)}
-a,button,summary{touch-action:manipulation;cursor:pointer}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:3px}
-a:hover,summary:hover{color:#0a4586}
+a,button{touch-action:manipulation;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:3px}
+a:hover{color:#0a4586}
 button{font:inherit;color:inherit;background:transparent;border:0}
 [hidden]{display:none!important}
 .skip{position:fixed;left:1rem;top:-100px;background:white;padding:.7em;z-index:2}
 .skip:focus{top:1rem}
 .icon{height:1em;width:1em;flex:none;vertical-align:middle}
 header{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--rule);margin-bottom:24px}
-.identity h1 a,nav a,.contact,.work-title,.card{color:inherit}
+.identity a,nav a,.contact,.work-title,.card{color:inherit}
+.affiliation:hover,.institution:hover,.venue-link:hover,.figure-button:hover{text-decoration:underline;text-underline-offset:3px;color:var(--blue)}
+.institution{color:var(--blue)}
 .identity p{color:var(--quiet);margin-top:4px}
 .term,.role-part{white-space:nowrap}
 nav{display:flex;gap:18px;max-width:100%;flex-wrap:wrap;flex:none;align-items:center;justify-content:center}
 nav a{white-space:nowrap;padding-block:5px}
-nav a:hover,.work-title:hover,.card:hover h3,nav .active,.identity h1 a:hover{color:var(--blue)}
+nav a:hover,.work-title:hover,.note:hover h3,nav .active,.identity h1 a:hover{color:var(--blue)}
 .language{font-size:.925rem;color:var(--quiet)}
 /* At narrow widths the portrait is part of the header. Wider layouts place it beside the introduction. */
 .profile-header{position:relative}
@@ -37,7 +39,8 @@ nav a:hover,.work-title:hover,.card:hover h3,nav .active,.identity h1 a:hover{co
 .portrait img{position:absolute;left:50%;top:50%;width:115.862%;height:auto;display:block;transform:translate(-43.899%,-47.8795%)}
 .pitch h2{display:block;border:0;margin-top:0;font-size:1.75rem;font-weight:600;letter-spacing:-.004em;padding-bottom:0;margin-bottom:14px}
 .lead{font-size:1.05rem;line-height:1.45;text-wrap:balance}
-.lead .inline:first-child,.section-note span{white-space:nowrap}
+.lead strong{font-weight:590}
+.section-note span{white-space:nowrap}
 .work h3,.paper h3,.note h3,.talk h3{text-wrap:balance}
 .thumb img.alternate{position:absolute;inset:0;opacity:0;object-position:center;object-fit:contain;background:#fff;transition:opacity .34s ease}
 .thumb.learning img.alternate{object-fit:cover;object-position:50% 23%}
@@ -58,7 +61,11 @@ html:lang(zh) .updates{line-height:1.7;text-autospace:normal}
 .block{margin-bottom:20px}
 .section-note,.authors,.venue,.talk p,figcaption{font-size:.9rem}
 .section-note,.authors,figcaption,.card p{color:var(--quiet)}
-.section-note,.venue{margin-bottom:8px}
+.section-note{margin-bottom:8px}
+.source{color:var(--blue);font-size:.8rem;font-weight:500;white-space:nowrap;padding-left:3px}
+.work-title:hover .source{text-decoration:underline;text-underline-offset:3px}
+.venue-link{color:var(--blue)}
+.figure-button{padding:2px 0;margin-left:.5rem;font-size:.85rem;color:var(--blue)}
 #papers .section-note{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px}
 #papers .section-note span{font-size:.85rem}
 .language{font-family:'Public Sans','Microsoft YaHei',sans-serif}
@@ -80,7 +87,6 @@ html:lang(zh) .updates{line-height:1.7;text-autospace:normal}
 .thumb:hover .panel img{transform:none}
 .thumb .panel{transition:transform var(--ease)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.thumb:hover .panel{transform:scale(1.025)}}
-.talklink{display:block;margin-top:.45rem;font-size:.875rem;color:var(--blue)}
 html:lang(zh) .inline{white-space:nowrap}
 html:lang(zh) .lead{text-wrap:pretty;line-break:strict}
 .work-text{min-width:0;flex:1}
@@ -88,51 +94,35 @@ html:lang(zh) .lead{text-wrap:pretty;line-break:strict}
 .authors{margin-bottom:.2rem}
 .authors abbr{text-decoration:none;cursor:help}
 .distinction{color:#a54e08}
-.resources,.social{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.875rem}
-.resources a:hover,.social a:hover,.section-note a:hover,footer a:hover{text-decoration:underline;text-underline-offset:3px}
+footer a:hover,.section-note a:hover{text-decoration:underline;text-underline-offset:3px}
 .card{display:flex;border:1px solid var(--rule);overflow:hidden;border-radius:8px}
 .card+.card{margin-top:16px}
-.card:hover{border-color:var(--blue);background:#fff;box-shadow:0 2px 8px #00000014}
+.note:hover{border-color:var(--blue);background:#fff;box-shadow:0 2px 8px #00000014}
 .card h3{transition:color var(--ease);line-height:1.3}
 .note{flex-direction:column;gap:8px;padding:16px 20px}
 .note h3{font-size:1.15rem}
 .note p{font-size:.95rem;line-height:1.5}
 .talk{align-items:center;gap:16px}
 .talk img{width:240px;height:135px;object-fit:contain;flex:none;background:#fff;padding:6px;transition:transform var(--ease)}
-@media(hover:hover) and (prefers-reduced-motion:no-preference){.talk:hover img{transform:scale(1.02)}}
 .talk div{padding:16px}
 .talk h3{font-size:1.05rem}
 .index main>.block{margin:0}
 .work{scroll-margin-top:8px}
 .work:target h3 a{color:var(--blue)}
-.index main>.block+.block{margin-top:32px}
+.index main>.block+.block{margin-top:30px}
+.index main>.bio+.interests{margin-top:24px}
 .index .block>h2{margin:0 0 12px}
-.index .bio p{line-height:1.52;text-wrap:pretty}
-.bio details{margin-top:6px}
-.bio details p{margin:12px 0 14px}
-.bio details ul{margin:8px 0 0}
-.bio summary{padding-block:2px}
+.index :is(.bio,.interests) p{line-height:1.52;text-wrap:pretty}
 .work h3{line-height:1.28;font-size:1rem;margin:0 0 4px;font-weight:620}
 .takeaway{margin:0 0 6px;font-size:.9375rem;line-height:1.45;text-wrap:pretty}
 html:lang(zh) .takeaway{line-height:1.63}
-.work .meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px}
-.work .resources{gap:6px 14px}
-.work .venue{margin:0}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-bottom:18px}
 .section-head h2,.section-head .section-note{margin:0}
-.index .bio{display:grid;grid-template-columns:4.75rem minmax(0,1fr);gap:12px;align-items:baseline}
-.index .bio h2{justify-self:start}
-.bio summary:hover{text-decoration:underline;text-underline-offset:3px}
-.bio details ul{padding-left:1.15em}
 .work .authors strong{color:var(--ink);font-weight:580}
 .work .authors{margin-bottom:5px;text-wrap:pretty}
 .work:last-child{margin-bottom:0;padding-bottom:0}
 .index .block:last-child{margin-bottom:16px}
-details,.social{font-size:.9rem;margin-top:16px}
-summary{cursor:pointer;color:var(--blue);width:fit-content;max-width:100%}
-details ul{padding-left:20px;color:var(--quiet)}
-details li+li{margin-top:6px}
-.social{gap:8px 18px;font-size:inherit;margin:0;flex:1 0 100%}
+.social{display:flex;flex-wrap:wrap;gap:8px 18px;flex:1 0 100%}
 footer{margin-top:32px;border-top:1px solid var(--rule);padding:24px 0;font-size:.875rem;color:var(--quiet)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .subintro h2,.reading h2,#gallery h2{font-size:1.75rem;border:0}
@@ -166,7 +156,7 @@ dialog::backdrop{background:#101923a8}
 .controls{flex:none;font-size:.875rem;color:var(--quiet);font-variant-numeric:tabular-nums}
 .large{display:grid;place-items:center;padding:16px;cursor:zoom-in}
 .large img{display:block;max-width:100%;max-height:60dvh;object-fit:contain}
-:lang(zh-CN) .lead,:lang(zh-CN) .bio p,:lang(zh-CN) .note p{line-height:1.72}
+:lang(zh-CN) .lead,:lang(zh-CN) .index :is(.bio,.interests) p,:lang(zh-CN) .note p{line-height:1.72}
 html:lang(zh) .work h3{line-height:1.42}
 html:lang(zh) nav{gap:24px}
 @media(min-width:769px) and (max-width:805px){nav{gap:13px}}
@@ -200,18 +190,13 @@ html:lang(zh) nav{gap:24px}
  .contacts{justify-content:flex-start}
  .profile-header .identity p{max-width:230px;font-size:.965rem;text-wrap:balance}
  html:lang(zh) .profile-header .identity p{max-width:15em;text-wrap:pretty}
- .index .bio p{line-height:1.55}
+ .index :is(.bio,.interests) p{line-height:1.55}
  .talk{flex-direction:column;align-items:stretch;gap:0}
  .talk img{width:100%;height:auto;aspect-ratio:2/1}
  .work{flex-direction:column;gap:14px;margin-bottom:20px;padding-bottom:20px}
  .thumb{width:100%}
  .work-text{width:100%}
  .work h3{font-size:1.075rem}
- .work .meta{display:block}
- .work .venue{margin-bottom:5px}
- .index .bio{display:block}
- .index .bio>div,.index .bio>div>p{display:inline}
- .index .bio h2{display:inline;line-height:1.55;font-size:1.04rem;margin:0 .55rem 0 0;border:0;padding:0}
  #papers .section-head{display:block}
  #papers .section-note{margin-top:9px}
  #papers .section-note a{order:-1}
@@ -229,7 +214,7 @@ html:lang(zh) nav{gap:24px}
  .social{gap:10px 16px}
  .work h3,.paper h3{line-height:1.34}
  .work h3{margin-bottom:6px}
- .resources a{padding:4px 0}
+ .figure-button{padding-block:5px}
  .controls{margin-left:auto}
 }
 @media(max-width:460px){
@@ -246,7 +231,7 @@ html:lang(zh) nav{gap:24px}
 }
 @media(max-width:370px){
  .profile-header .identity p{font-size:.9rem}
- .lead .inline:first-child{white-space:normal}
+ .lead .term{white-space:normal}
  .updates li{grid-template-columns:1fr;gap:1px}
 }
 @media(max-height:540px) and (orientation:landscape){
