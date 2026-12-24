@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/publications.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/advice.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/gallery.html</loc><lastmod>2026-11-05</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/index.zh.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/publications.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/publications.zh.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/advice.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/advice.zh.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/gallery.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://qi-n-qigt.github.io/qinqi_personal_web/gallery.zh.html</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

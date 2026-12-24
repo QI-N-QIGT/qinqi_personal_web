@@ -1,67 +1,56 @@
-// Rebuild crawlable English HTML from the same renderer used by the language toggle.
-// Run from this repository with: node scripts/build-static.cjs
+// Both languages are static HTML. Only regenerate the search metadata and sitemap.
 const fs = require('node:fs');
 const path = require('node:path');
-const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const siteUrl = 'https://qi-n-qigt.github.io/qinqi_personal_web/';
-const pages = ['index.html', 'publications.html', 'advice.html', 'gallery.html'];
-const code = fs.readFileSync(path.join(root, 'assets/js/main.js'), 'utf8');
+const pages = ['index', 'publications', 'advice', 'gallery'].flatMap(key => [key + '.html', key + '.zh.html']);
+const image = siteUrl + 'assets/qi-mountains.png';
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const makeNode = () => ({attributes: {}, setAttribute(key, value) {this.attributes[key] = value;}, addEventListener() {}});
+
 for (const page of pages) {
   const file = path.join(root, page);
   let html = fs.readFileSync(file, 'utf8').replace(/\r\n?/g, '\n');
-  const nodes = Object.fromEntries([...html.matchAll(/\bid="([^"]+)"/g)].map(match => [match[1], makeNode()]));
-  const title = makeNode();
-  const meta = {};
-  vm.runInNewContext(code, {
-    document: {documentElement: {}, getElementById: id => nodes[id] || null,
-      querySelector: selector => selector === 'title' ? title : (meta[selector] ||= makeNode()), addEventListener() {}},
-    location: {pathname: '/' + page}, localStorage: {getItem: () => null, setItem() {}}, Date
-  });
-  for (const [id, node] of Object.entries(nodes)) {
-    const content = node.innerHTML !== undefined ? node.innerHTML : node.textContent !== undefined ? escape(node.textContent) : undefined;
-    if (content === undefined) continue;
-    const escapedId = id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const element = new RegExp(`(<([a-z][a-z0-9]*)\\b[^>]*\\bid="${escapedId}"[^>]*>)[\\s\\S]*?(<\\/\\2>)`, 'i');
-    if (!element.test(html)) throw new Error(`Cannot render ${page}#${id}`);
-    html = html.replace(element, (_, open, tag, close) => open + content + close);
-  }
-  html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + escape(title.textContent) + '</title>');
-  const url = page === 'index.html' ? siteUrl : siteUrl + page;
-  const description = meta['meta[name="description"]'].attributes.content;
+  const enPage = page.replace('.zh.html', '.html');
+  const home = enPage === 'index.html';
+  const zh = enPage !== page;
+  const enUrl = home ? siteUrl : siteUrl + enPage;
+  const zhUrl = siteUrl + enPage.replace('.html', '.zh.html');
+  const url = zh ? zhUrl : enUrl;
+  const title = html.match(/<title>([^<]+)<\/title>/)[1].replace(/"/g, '&quot;');
+  const description = html.match(/<meta name="description" content="([^"]+)">/)[1];
   const fields = [
-    `<meta name="description" content="${escape(description)}">`,
-    `<meta name="author" content="Qi Qin">`,
+    `<link rel="alternate" hreflang="en" href="${enUrl}">`,
+    `<link rel="alternate" hreflang="zh-CN" href="${zhUrl}">`,
+    `<link rel="alternate" hreflang="x-default" href="${enUrl}">`,
     `<link rel="canonical" href="${url}">`,
     `<link rel="sitemap" type="application/xml" href="${siteUrl}sitemap.xml">`,
-    `<meta property="og:type" content="${page === 'index.html' ? 'profile' : 'website'}">`,
-    `<meta property="og:title" content="${escape(title.textContent)}">`,
-    `<meta property="og:description" content="${escape(description)}">`,
+    `<meta property="og:type" content="${home ? 'profile' : 'website'}">`,
+    `<meta property="og:title" content="${title}">`,
+    `<meta property="og:description" content="${description}">`,
     `<meta property="og:url" content="${url}">`,
-    `<meta property="og:image" content="${siteUrl}qq_jpg.jpg">`,
+    `<meta property="og:image" content="${image}">`,
     `<meta property="og:image:alt" content="Qi Qin, Tsinghua University">`,
-    `<meta property="og:locale" content="en_US">`,
+    `<meta property="og:locale" content="${zh ? 'zh_CN' : 'en_US'}">`,
     `<meta name="twitter:card" content="summary">`,
-    `<meta name="twitter:title" content="${escape(title.textContent)}">`,
-    `<meta name="twitter:description" content="${escape(description)}">`,
-    `<meta name="twitter:image" content="${siteUrl}qq_jpg.jpg">`
+    `<meta name="twitter:title" content="${title}">`,
+    `<meta name="twitter:description" content="${description}">`,
+    `<meta name="twitter:image" content="${image}">`
   ];
-  if (page === 'index.html') {
+  if (home) {
     const person = {
       '@type': 'Person', '@id': siteUrl + '#person', name: 'Qi Qin', alternateName: '秦琦',
-      url: siteUrl, image: siteUrl + 'qq_jpg.jpg', jobTitle: 'Postdoctoral Researcher',
+      url: siteUrl, image: image, jobTitle: 'Postdoctoral Researcher',
       description, affiliation: {'@type': 'CollegeOrUniversity', name: 'Tsinghua University',
         department: {'@type': 'Organization', name: 'School of Integrated Circuits'}},
       knowsAbout: ['Computing-in-memory', 'On-chip learning', 'Neuromorphic computing', 'AI hardware', 'Large language model inference'],
-      sameAs: ['scholar-link', 'github-link', 'researchgate-link', 'linkedin-link'].map(id => {
-        const link = html.match(new RegExp(`<a\\b[^>]*id="${id}"[^>]*href="([^"]+)"`));
-        if (!link) throw new Error(`Missing verified profile link: ${id}`);
-        return link[1].replace(/&amp;/g, '&');
-      })
+      sameAs: [
+        "https://scholar.google.com/citations?user=krv0LagAAAAJ&hl=en",
+        "https://github.com/QI-N-QIGT",
+        "https://www.researchgate.net/profile/Qi-Qin-5?ev=hdr_xprf",
+        "https://www.linkedin.com/in/%E7%90%A6-%E7%A7%A6-24aa80203/?locale=en_US"
+      ]
     };
-    const schema = {'@context': 'https://schema.org', '@type': 'ProfilePage', '@id': siteUrl + '#profile', url: siteUrl, mainEntity: person};
+    const schema = {'@context': 'https://schema.org', '@type': 'ProfilePage', '@id': url + '#profile', url, inLanguage: zh ? 'zh-CN' : 'en', mainEntity: person};
     fields.push('<script type="application/ld+json">\n' + JSON.stringify(schema, null, 2).replace(/</g, '\\u003c') + '\n</script>');
   }
   const block = '<!-- search metadata:start -->\n' + fields.join('\n') + '\n<!-- search metadata:end -->';
@@ -74,7 +63,7 @@ for (const page of pages) {
   console.log('Rendered ' + page);
 }
 // Actual modification date for this release; update this when publishing future changes.
-const modified = '2026-11-05';
+const modified = '2026-12-24';
 const locations = pages.map(page => page === 'index.html' ? siteUrl : siteUrl + page);
 const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   locations.map(url => `  <url><loc>${escape(url)}</loc><lastmod>${modified}</lastmod></url>`).join('\n') + '\n</urlset>\n';
