@@ -34,7 +34,7 @@
       news: [
   {
     "date": "2026.12",
-    "text": "Our work on extending RRAM weak-update endurance through stuck-triggered SET/RESET recovery for continual on-chip learning has been accepted to IEEE EDTM 2027 (oral presentation)."
+    "text": "Our work on extending RRAM weak-update endurance through stuck-triggered SET/RESET recovery for continual on-chip learning has been accepted to IEEE EDTM 2027 (oral presentation). 🎉"
   },
   {
     "date": "2026",
@@ -282,7 +282,7 @@
       news: [
   {
     "date": "2026.12",
-    "text": "关于通过卡滞触发的SET/RESET恢复提升RRAM弱更新耐久性、支持持续片上学习的工作被IEEE EDTM 2027录用（口头报告）。"
+    "text": "关于通过卡滞触发的SET/RESET恢复提升RRAM弱更新耐久性、支持持续片上学习的工作被IEEE EDTM 2027录用（口头报告）。 🎉"
   },
   {
     "date": "2026",
