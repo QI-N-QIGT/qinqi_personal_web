@@ -26,6 +26,10 @@ header{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-betw
 .identity p{color:var(--quiet);margin-top:4px}
 .term,.role-part{white-space:nowrap}
 nav{display:flex;gap:18px;max-width:100%;flex-wrap:wrap;flex:none;align-items:center;justify-content:center}
+@media(min-width:769px){
+ html:lang(en) .identity p{font-size:.94rem}
+ html:lang(en) nav{font-size:.95rem;gap:clamp(11px,calc(10vw - 66px),14px)}
+}
 nav a{white-space:nowrap;padding-block:5px}
 nav a:hover,.work-title:hover,.note:hover h3,nav .active,.identity h1 a:hover{color:var(--blue)}
 .language{font-size:.925rem;color:var(--quiet)}
@@ -33,7 +37,7 @@ nav a:hover,.work-title:hover,.note:hover h3,nav .active,.identity h1 a:hover{co
 .profile-header{position:relative}
 .intro{display:flex;align-items:center;padding:0;min-height:200px;margin:40px 0 30px}
 .profile-header .portrait{position:absolute;top:calc(100% + 41px);right:0}
-.pitch{flex:1;max-width:65%;min-width:0}
+.pitch{flex:1;max-width:65%;min-width:0;container-type:inline-size}
 /* The full photograph is left intact. Show the upper body, mountains and sky inside the circular frame. */
 .portrait{position:relative;flex:none;overflow:hidden;border-radius:50%;width:200px;height:200px;background:var(--page)}
 .portrait img{position:absolute;left:50%;top:50%;width:115.862%;height:auto;display:block;transform:translate(-43.899%,-47.8795%)}
@@ -49,7 +53,27 @@ nav a:hover,.work-title:hover,.note:hover h3,nav .active,.identity h1 a:hover{co
 }
 .inline{font-weight:570;letter-spacing:normal;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px}
 .contacts{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0;font-size:.875rem}
-.contact{display:flex;align-items:center;gap:.35rem;border:1px solid var(--rule);border-radius:6px;padding:.5em .8em}
+.contact{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--rule);border-radius:7px;padding:7px 11px;background:#fff;font-weight:500}
+.contact img{display:block;flex:none;width:22px;height:22px;transition:transform .2s ease-out}
+.contact:focus-visible{border-color:var(--blue)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .contact:hover img{transform:translateY(-1px) scale(1.06)}
+}
+@container (max-width:445px){
+ .contacts{gap:6px}
+ .contact{flex:auto;padding:9px 4px;gap:4px}
+ .contact img{width:20px;height:20px}
+}
+@container (max-width:355px){
+ .contacts{gap:4px;font-size:.84rem}
+ .contact{padding-inline:2px}
+ .contact img{width:18px;height:18px}
+}
+@container (max-width:323px){
+ .contacts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;font-size:.875rem}
+ .contact{gap:7px}
+ .contact img{width:21px;height:21px}
+}
 .contact:hover,.controls button:hover,.viewer-head button:hover{border-color:var(--blue);background:#fff}
 .updates{display:grid;gap:7px;margin:0;padding:0;list-style:none;font-size:.94rem;line-height:1.475}
 .updates li{display:grid;grid-template-columns:4.75rem minmax(0,1fr);gap:12px;align-items:baseline}
@@ -159,12 +183,9 @@ dialog::backdrop{background:#101923a8}
 :lang(zh-CN) .lead,:lang(zh-CN) .index :is(.bio,.interests) p,:lang(zh-CN) .note p{line-height:1.72}
 html:lang(zh) .work h3{line-height:1.42}
 html:lang(zh) nav{gap:24px}
-@media(min-width:769px) and (max-width:805px){nav{gap:13px}}
 @media(min-width:591px) and (max-width:768px){
  .intro{margin:30px 0 26px;min-height:165px}
  .profile-header .portrait{top:calc(100% + 50px);width:162px;height:162px}
- .contacts{gap:6px}
- .contact{padding:8px}
  .lead{text-wrap:pretty}
  .pitch{max-width:calc(100% - 192px)}
 }
@@ -207,8 +228,6 @@ html:lang(zh) nav{gap:24px}
  .updates{font-size:.9375rem;gap:11px}
  .updates li{grid-template-columns:4rem minmax(0,1fr);gap:10px}
  .updates time{font-size:.85rem;font-weight:500}
- .contact{padding:8px 10px}
- .contacts{gap:7px;margin-bottom:0}
  .note h3{font-size:1.06rem}
  .card p{font-size:.93rem}
  .social{gap:10px 16px}
@@ -217,13 +236,12 @@ html:lang(zh) nav{gap:24px}
  .figure-button{padding-block:5px}
  .controls{margin-left:auto}
 }
-@media(max-width:460px){
- nav,html:lang(zh) nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
- nav a{min-height:36px;line-height:26px}
- .contacts{display:flex;gap:6px;font-size:.875rem;margin:14px 0 0;width:100%}
- .contact{flex:1 1 auto;justify-content:center;padding:9px 4px;gap:4px}
+@media(max-width:500px){
+ nav,html:lang(zh) nav{display:grid;grid-template-columns:repeat(3,auto) auto;gap:0 6px;justify-content:space-between;text-align:left}
+ nav a{display:flex;align-items:center;min-height:38px;min-width:40px}
+ nav .language{grid-column:4;grid-row:1 / span 2;border-left:1px solid var(--rule);padding-inline:clamp(12px,4vw,20px) 2px}
 }
-@media(max-width:356px){.contacts{display:grid;grid-template-columns:repeat(2,1fr);max-width:none;gap:8px;font-size:.875rem}.identity p{font-size:.925rem}}
+@media(max-width:356px){.identity p{font-size:.925rem}}
 @media(max-width:346px){.identity p{max-width:235px;margin-inline:auto;text-wrap:balance}.lead{font-size:1rem}.section-note{font-size:.86rem}}
 @media(max-width:386px){
  .profile-header .role-part{display:block}

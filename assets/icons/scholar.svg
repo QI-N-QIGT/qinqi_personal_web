@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="cap" x1="0" y1="0" x2="0.75" y2="1">
+      <stop offset="0%" stop-color="#67cdff"/>
+      <stop offset="50%" stop-color="#377aff"/>
+      <stop offset="100%" stop-color="#253bd6"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="0" y1="0" x2="0.75" y2="1">
+      <stop offset="0%" stop-color="#247eea"/>
+      <stop offset="100%" stop-color="#152fa7"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="0.75" y2="1">
+      <stop offset="0%" stop-color="#e1faff"/>
+      <stop offset="50%" stop-color="#88c7ff"/>
+      <stop offset="100%" stop-color="#4585ed"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#cap)" d="M.5 11.4 16 1l15.5 10.4L16 22Z"/>
+  <path fill="url(#facet)" d="M16 1v21l15.5-10.6Z"/>
+  <path stroke="#fff" opacity=".6" stroke-width=".8" d="M2.7 11 16 2.1"/>
+  <path fill="#2246ad" d="m5.1 14.6 10.9 6 10.9-6V21q-11 6-21.8 0Z"/>
+  <circle cx="16" cy="21.7" r="9.35" fill="url(#orb)"/>
+  <path fill="#fff" opacity=".4" d="M6.65 21.7a9.35 9.35 0 0 1 18.7 0Z"/>
+  <path d="M16 10.6 29 13v6.8" stroke="#09a2dc" stroke-width="1.9" stroke-linejoin="round" fill="none"/>
+  <circle cx="29" cy="20.5" r="1.65" fill="#00a8e8"/>
+</svg>

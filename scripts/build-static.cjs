@@ -100,7 +100,7 @@ for (const page of pages) {
   console.log('Rendered ' + page);
 }
 // Actual modification date for this release; update this when publishing future changes.
-const modified = '2026-12-24';
+const modified = '2026-12-25';
 const locations = pages.map(page => page === 'index.html' ? siteUrl : siteUrl + page);
 const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   locations.map(url => `  <url><loc>${escape(url)}</loc><lastmod>${modified}</lastmod></url>`).join('\n') + '\n</urlset>\n';
