@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const siteUrl = 'https://qi-n-qigt.github.io/qinqi_personal_web/';
-const image = siteUrl + 'assets/qi-mountains.png';
+const image = siteUrl + 'assets/qi-qin-autumn.png';
 // Both languages and all collections refer to the same researcher.
 const person = {
   '@type': 'Person', '@id': siteUrl + '#person',

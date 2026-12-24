@@ -38,9 +38,9 @@ nav a:hover,.work-title:hover,.note:hover h3,nav .active,.identity h1 a:hover{co
 .intro{display:flex;align-items:center;padding:0;min-height:200px;margin:40px 0 30px}
 .profile-header .portrait{position:absolute;top:calc(100% + 41px);right:0}
 .pitch{flex:1;max-width:65%;min-width:0;container-type:inline-size}
-/* The full photograph is left intact. Show the upper body, mountains and sky inside the circular frame. */
+/* The square portrait is framed for a centered circle at every size. */
 .portrait{position:relative;flex:none;overflow:hidden;border-radius:50%;width:200px;height:200px;background:var(--page)}
-.portrait img{position:absolute;left:50%;top:50%;width:115.862%;height:auto;display:block;transform:translate(-43.899%,-47.8795%)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover}
 .pitch h2{display:block;border:0;margin-top:0;font-size:1.75rem;font-weight:600;letter-spacing:-.004em;padding-bottom:0;margin-bottom:14px}
 .lead{font-size:1.05rem;line-height:1.45;text-wrap:balance}
 .lead strong{font-weight:590}
