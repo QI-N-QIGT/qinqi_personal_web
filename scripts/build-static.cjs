@@ -42,7 +42,7 @@ for (const page of pages) {
       url: siteUrl, image: image, jobTitle: 'Postdoctoral Researcher',
       description, affiliation: {'@type': 'CollegeOrUniversity', name: 'Tsinghua University',
         department: {'@type': 'Organization', name: 'School of Integrated Circuits'}},
-      knowsAbout: ['Computing-in-memory', 'On-chip learning', 'Neuromorphic computing', 'AI hardware', 'Large language model inference'],
+      knowsAbout: ['Computing-in-memory architectures', 'On-chip learning', 'Continual learning', 'Edge intelligence'],
       sameAs: [
         "https://scholar.google.com/citations?user=krv0LagAAAAJ&hl=en",
         "https://github.com/QI-N-QIGT",
