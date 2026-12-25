@@ -79,8 +79,9 @@ nav a:hover,.work-title:hover,.note:hover h3,nav .active,.identity h1 a:hover{co
 .updates li{display:grid;grid-template-columns:4.75rem minmax(0,1fr);gap:12px;align-items:baseline}
 .updates time{font-size:.9rem;font-variant-numeric:tabular-nums;color:var(--quiet);white-space:nowrap}
 .updates p{text-wrap:pretty}.oral{white-space:nowrap}
-.news-link{font-weight:540;white-space:nowrap}
-.news-link:hover{text-decoration:underline;text-underline-offset:3px}
+.updates a{font-weight:540}
+.updates a:hover{color:#0a4586;text-decoration:underline;text-underline-offset:3px}
+.news-link{white-space:nowrap}
 html:lang(zh) .updates{line-height:1.7;text-autospace:normal}
 .block{margin-bottom:20px}
 .section-note,.authors,.venue,.talk p,figcaption{font-size:.9rem}
